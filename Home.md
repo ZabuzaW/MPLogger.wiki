@@ -17,5 +17,6 @@ For the _FreewarWiki - Part_ edit **MpFetcher.java#FETCH_DB_URL** to point on yo
 # Note on accounts
 For fetching market prices from Freewar an account in every world is needed. Set the corresponding data in **login.php**.
 Also a database is needed, set the corresponding data in **connectdb.php**.
+If the Freewar bot has a problem it sends a mail, set the mail adress in **sendMessage.php**.
 
 For connecting to FreewarWiki an account is needed. Set the corresponding data in **WikiHub.java#USER** and **WikiHub.java#PASSWD**.
