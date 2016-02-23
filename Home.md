@@ -7,6 +7,9 @@ For processing the database and creating the corresponding articles in FreewarWi
 
 ![User Interface]( http://i.imgur.com/MaQMuFh.jpg)
 
+# Requirements
+The **MPFetcher** requires the library **Java Wiki Bot Framework** (https://github.com/eldur/jwbf) in the build path.
+
 # How to use an own database
 Account data needs to be set in **connectdb.php**. The structure of the database is described in the following picture.
 
